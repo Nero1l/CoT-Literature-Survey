@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="614" viewBox="0 0 1000 614" role="img" aria-labelledby="title desc" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<title id="title">Coverage by topic and year</title><desc id="desc">Labeled heatmap showing the number of cataloged works in each year. Prompting &amp; decomposition: 2024, 6, 2025, 19, 2026, 41. Adaptive reasoning: 2024, 0, 2025, 23, 2026, 47. Verification &amp; selection: 2024, 11, 2025, 34, 2026, 61. Trace faithfulness: 2024, 10, 2025, 27, 2026, 64. Uncertainty &amp; abstention: 2024, 31, 2025, 24, 2026, 72. Judges &amp; human decisions: 2024, 9, 2025, 41, 2026, 92. Latent reasoning: 2024, 12, 2025, 43, 2026, 49. Learned representations: 2024, 26, 2025, 37, 2026, 53. Circuits &amp; model auditing: 2024, 29, 2025, 36, 2026, 67</desc>
+<rect x="0" y="0" width="1000" height="614" rx="18" fill="#faf9f5" stroke="none"/>
+<text x="31" y="52" font-size="36" font-weight="700" fill="#172f3b" text-anchor="start" >Coverage by topic and year</text>
+<text x="32" y="82" font-size="18" font-weight="400" fill="#4b5e66" text-anchor="start" >Number of works in this catalog. Darker cells indicate larger counts.</text>
+<text x="33" y="126" font-size="17" font-weight="600" fill="#425861" text-anchor="start" >Research topic</text>
+<text x="511" y="126" font-size="18" font-weight="650" fill="#354b56" text-anchor="middle" >2024</text>
+<text x="638" y="126" font-size="18" font-weight="650" fill="#354b56" text-anchor="middle" >2025</text>
+<text x="765" y="126" font-size="18" font-weight="650" fill="#354b56" text-anchor="middle" >2026</text>
+<text x="920" y="126" font-size="18" font-weight="650" fill="#354b56" text-anchor="middle" >Total</text>
+<rect x="32" y="145" width="4" height="30" rx="2" fill="#146e69" stroke="none"/>
+<text x="51" y="167" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Prompting &amp; decomposition</text>
+<rect x="453" y="143" width="116" height="35" rx="5" fill="#e9f0e8" stroke="none"/>
+<text x="511" y="167" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >6</text>
+<rect x="580" y="143" width="116" height="35" rx="5" fill="#d8e8dd" stroke="none"/>
+<text x="638" y="167" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >19</text>
+<rect x="707" y="143" width="116" height="35" rx="5" fill="#93c4b4" stroke="none"/>
+<text x="765" y="167" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >41</text>
+<text x="920" y="167" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >66</text>
+<rect x="32" y="186" width="4" height="30" rx="2" fill="#146e69" stroke="none"/>
+<text x="51" y="208" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Adaptive reasoning</text>
+<rect x="453" y="184" width="116" height="35" rx="5" fill="#f3f4ef" stroke="none"/>
+<text x="511" y="208" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >0</text>
+<rect x="580" y="184" width="116" height="35" rx="5" fill="#d8e8dd" stroke="none"/>
+<text x="638" y="208" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >23</text>
+<rect x="707" y="184" width="116" height="35" rx="5" fill="#93c4b4" stroke="none"/>
+<text x="765" y="208" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >47</text>
+<text x="920" y="208" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >70</text>
+<rect x="32" y="227" width="4" height="30" rx="2" fill="#146e69" stroke="none"/>
+<text x="51" y="249" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Verification &amp; selection</text>
+<rect x="453" y="225" width="116" height="35" rx="5" fill="#e9f0e8" stroke="none"/>
+<text x="511" y="249" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >11</text>
+<rect x="580" y="225" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="638" y="249" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >34</text>
+<rect x="707" y="225" width="116" height="35" rx="5" fill="#66a99a" stroke="none"/>
+<text x="765" y="249" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >61</text>
+<text x="920" y="249" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >106</text>
+<path d="M32 267L970 267" fill="none" stroke="#cbd5d0" stroke-width="1" stroke-linecap="round"/>
+<rect x="32" y="275" width="4" height="30" rx="2" fill="#9b512d" stroke="none"/>
+<text x="51" y="297" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Trace faithfulness</text>
+<rect x="453" y="273" width="116" height="35" rx="5" fill="#e9f0e8" stroke="none"/>
+<text x="511" y="297" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >10</text>
+<rect x="580" y="273" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="638" y="297" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >27</text>
+<rect x="707" y="273" width="116" height="35" rx="5" fill="#66a99a" stroke="none"/>
+<text x="765" y="297" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >64</text>
+<text x="920" y="297" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >101</text>
+<rect x="32" y="316" width="4" height="30" rx="2" fill="#9b512d" stroke="none"/>
+<text x="51" y="338" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Uncertainty &amp; abstention</text>
+<rect x="453" y="314" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="511" y="338" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >31</text>
+<rect x="580" y="314" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="638" y="338" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >24</text>
+<rect x="707" y="314" width="116" height="35" rx="5" fill="#66a99a" stroke="none"/>
+<text x="765" y="338" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >72</text>
+<text x="920" y="338" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >127</text>
+<rect x="32" y="357" width="4" height="30" rx="2" fill="#9b512d" stroke="none"/>
+<text x="51" y="379" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Judges &amp; human decisions</text>
+<rect x="453" y="355" width="116" height="35" rx="5" fill="#e9f0e8" stroke="none"/>
+<text x="511" y="379" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >9</text>
+<rect x="580" y="355" width="116" height="35" rx="5" fill="#93c4b4" stroke="none"/>
+<text x="638" y="379" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >41</text>
+<rect x="707" y="355" width="116" height="35" rx="5" fill="#1a665f" stroke="none"/>
+<text x="765" y="379" font-size="19" font-weight="650" fill="#fff" text-anchor="middle" >92</text>
+<text x="920" y="379" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >142</text>
+<path d="M32 397L970 397" fill="none" stroke="#cbd5d0" stroke-width="1" stroke-linecap="round"/>
+<rect x="32" y="405" width="4" height="30" rx="2" fill="#53548c" stroke="none"/>
+<text x="51" y="427" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Latent reasoning</text>
+<rect x="453" y="403" width="116" height="35" rx="5" fill="#e9f0e8" stroke="none"/>
+<text x="511" y="427" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >12</text>
+<rect x="580" y="403" width="116" height="35" rx="5" fill="#93c4b4" stroke="none"/>
+<text x="638" y="427" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >43</text>
+<rect x="707" y="403" width="116" height="35" rx="5" fill="#93c4b4" stroke="none"/>
+<text x="765" y="427" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >49</text>
+<text x="920" y="427" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >104</text>
+<rect x="32" y="446" width="4" height="30" rx="2" fill="#53548c" stroke="none"/>
+<text x="51" y="468" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Learned representations</text>
+<rect x="453" y="444" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="511" y="468" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >26</text>
+<rect x="580" y="444" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="638" y="468" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >37</text>
+<rect x="707" y="444" width="116" height="35" rx="5" fill="#93c4b4" stroke="none"/>
+<text x="765" y="468" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >53</text>
+<text x="920" y="468" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >116</text>
+<rect x="32" y="487" width="4" height="30" rx="2" fill="#53548c" stroke="none"/>
+<text x="51" y="509" font-size="19" font-weight="450" fill="#172f3b" text-anchor="start" >Circuits &amp; model auditing</text>
+<rect x="453" y="485" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="511" y="509" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >29</text>
+<rect x="580" y="485" width="116" height="35" rx="5" fill="#bcdbcc" stroke="none"/>
+<text x="638" y="509" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >36</text>
+<rect x="707" y="485" width="116" height="35" rx="5" fill="#66a99a" stroke="none"/>
+<text x="765" y="509" font-size="19" font-weight="650" fill="#173b37" text-anchor="middle" >67</text>
+<text x="920" y="509" font-size="20" font-weight="650" fill="#172f3b" text-anchor="middle" >132</text>
+<rect x="29" y="536" width="942" height="54" rx="8" fill="#203e46" stroke="none"/>
+<text x="51" y="570" font-size="21" font-weight="650" fill="#fff" text-anchor="start" >All nine topics</text>
+<text x="511" y="570" font-size="22" font-weight="650" fill="#fff" text-anchor="middle" >134</text>
+<text x="638" y="570" font-size="22" font-weight="650" fill="#fff" text-anchor="middle" >284</text>
+<text x="765" y="570" font-size="22" font-weight="650" fill="#fff" text-anchor="middle" >546</text>
+<text x="920" y="570" font-size="22" font-weight="650" fill="#fff" text-anchor="middle" >964</text>
+</svg>

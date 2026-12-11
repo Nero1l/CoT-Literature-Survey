@@ -1,35 +1,26 @@
 # Internal reasoning and latent computation
 
-Consider a model answering “Who hosted the Summer Olympics in the year this actor was born?” A correct country could come from recalling the year and then retrieving the host, or from an association between the actor and the country. The studies below distinguish those possibilities by controlling the questions, measuring when intermediate values become readable, and intervening on the states that carry them.
+These papers ask when an answer takes shape inside a model and whether the written explanation reflects that process.
 
-## Identifying the computation behind an answer
+## Hidden steps in factual and arithmetic reasoning
 
-### Do Large Language Models Perform Latent Multi-Hop Reasoning without Exploiting Shortcuts?
+- **Do Large Language Models Perform Latent Multi-Hop Reasoning without Exploiting Shortcuts?**<br>
+  Composing two known facts proves much easier for some kinds of intermediate information than for others. [Yang et al. · Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.205/)
+- **Arithmetic Without Algorithms: Language Models Solve Math with a Bag of Heuristics**<br>
+  Several language models answer basic arithmetic questions by combining simple numerical patterns. [Nikankin et al. · ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8c5f30296296d2ae402ebbd09aaa9c12-Abstract-Conference.html)
 
-The authors construct SOCRATES, a two-hop factual benchmark that filters likely training co-occurrences, frequent-answer shortcuts and partial matches. They compare direct answers with answers generated step by step, conditioning the composition test on knowledge of the constituent facts. The best models recovered the answer directly on 80% of eligible questions with a country as the intermediate fact, but only 5% with a year as the intermediate fact. [Yang et al. · Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.205/)
+## When answers emerge
 
-### Arithmetic Without Algorithms: Language Models Solve Math with a Bag of Heuristics
+- **Reasoning Theater: Disentangling Model Beliefs from Chain-of-Thought**<br>
+  On easy recall questions, the eventual answer often becomes readable before the written explanation reveals it. [Boppana et al. · ICML 2026](https://proceedings.mlr.press/v306/boppana26a.html)
+- **LLMs Faithfully and Iteratively Compute Answers During CoT: A Systematic Analysis With Multi-step Arithmetics**<br>
+  On controlled arithmetic tasks, intermediate answers emerge as the model writes its reasoning. [Kudo et al. · Findings of EACL 2026](https://aclanthology.org/2026.findings-eacl.59/)
 
-The authors locate neurons that affect the next-token answer to simple arithmetic prompts, then group those neurons by the numerical patterns that activate them. Some respond to operands in a particular range and favor a corresponding set of outputs. Intervening on groups of neurons shows that many such partial rules contribute to the models’ arithmetic accuracy, even on questions with a familiar textbook procedure. [Nikankin et al. · ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8c5f30296296d2ae402ebbd09aaa9c12-Abstract-Conference.html)
+## Planning beyond the written trace
 
-## Locating an answer in time
-
-### Reasoning Theater: Disentangling Model Beliefs from Chain-of-Thought
-
-At successive points in DeepSeek-R1 and GPT-OSS traces, the authors compare three predictions of the eventual answer. One reads hidden activations, one asks the model to answer immediately, and one reads the reasoning text generated so far. On easy recall questions, activations often reveal the eventual choice well before the text does. On harder questions, backtracking tends to coincide with larger changes in the probe’s predicted answer. [Boppana et al. · ICML 2026](https://proceedings.mlr.press/v306/boppana26a.html)
-
-### LLMs Faithfully and Iteratively Compute Answers During CoT: A Systematic Analysis With Multi-step Arithmetics
-
-Synthetic problems assign variables in a chain, so the value of every intermediate expression is known. The authors train linear probes at successive layers and token positions, then intervene on the states that encode those values. Answers become recoverable during the written calculation, and changing later reasoning states changes the final answer. The claim about faithfulness applies to these controlled arithmetic problems. [Kudo et al. · Findings of EACL 2026](https://aclanthology.org/2026.findings-eacl.59/)
-
-## Looking for alternatives in hidden states
-
-### Internal Planning in Language Models: Characterizing Horizon and Branch Awareness
-
-The authors compress hidden states into discrete codes with a vector-quantized autoencoder. They measure how much information a code carries about upcoming tokens and alternative valid continuations on grammar, path-finding and natural-language data. The distance over which future choices are predictable varies by task, and the codes can retain information about valid branches the model never generates. [Ustaomeroglu et al. · ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/da004051ce3fb70898f12395fc0c1fc3-Abstract-Conference.html)
-
-### Training Large Language Models to Reason in a Continuous Latent Space
-
-Coconut feeds the model’s final hidden state back as the next input embedding. During training, a curriculum progressively replaces written steps with these continuous states. On a graph reasoning task, changing how many latent steps precede verbalization lets the authors inspect which paths the model can still complete. The results suggest that a latent step can keep several candidate paths available. [Hao et al. · COLM 2025](https://arxiv.org/abs/2412.06769)
+- **Internal Planning in Language Models: Characterizing Horizon and Branch Awareness**<br>
+  Models can retain evidence of valid continuations they ultimately leave unexplored. [Ustaomeroglu et al. · ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/da004051ce3fb70898f12395fc0c1fc3-Abstract-Conference.html)
+- **Training Large Language Models to Reason in a Continuous Latent Space**<br>
+  Continuous hidden states can preserve several candidate paths on logical search tasks. [Hao et al. · COLM 2025](https://arxiv.org/abs/2412.06769) · [Code](https://github.com/facebookresearch/coconut)
 
 [Survey home](../README.md) · [Full annotated catalog for this chapter](../catalog/internal-reasoning.md)
