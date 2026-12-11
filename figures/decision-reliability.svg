@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="838" viewBox="0 0 1056 838" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Decision reliability: a reading guide</title>
+<desc id="desc">Which part of a decision do you need to trust? Trace faithfulness: Do Models Explain Themselves?, Walk the Talk?, Thought Branches, Unlearning reasoning steps, Making Reasoning Matter, Faithfulness metrics, Monitoring Monitorability. Uncertainty and abstention: Detecting hallucinations, Can LLMs Express Their Uncertainty?, Linguistic Calibration, Beyond Binary Rewards, Conformal Language Modeling, AbstentionBench. Judges and human decisions: JudgeBench, Judging the Judges, Large Legal Fictions, τ²-Bench, Fostering Appropriate Reliance, Diagnostic reasoning with AI, Patient care with GPT-4.</desc>
+<rect x="0" y="0" width="1056" height="838" rx="15" fill="#fafaf6" stroke="none" stroke-width="1"/>
+<rect x="18" y="16" width="1020" height="106" rx="13" fill="#573c30" stroke="none" stroke-width="1"/>
+<text x="41" y="62" font-size="36" font-weight="700" fill="#fff" text-anchor="start" >Decision reliability</text>
+<text x="42" y="94" font-size="20" font-weight="400" fill="#f4f5f1" text-anchor="start" >Which part of a decision do you need to trust?</text>
+<text x="1010" y="60" font-size="21" font-weight="600" fill="#fff" text-anchor="end" >20 papers</text>
+<path d="M188 145V165" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M184 159l4 7 4-7" fill="none" stroke="#79908c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M528 145V165" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524 159l4 7 4-7" fill="none" stroke="#79908c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M868 145V165" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M864 159l4 7 4-7" fill="none" stroke="#79908c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M188 145h680M528 122v23" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="27" y="169" width="322" height="647" rx="10" fill="white" stroke="#d2dcd7" stroke-width="1"/>
+<rect x="28" y="170" width="320" height="189" rx="9" fill="#f7ebdf" stroke="none" stroke-width="1"/>
+<rect x="28" y="342" width="320" height="17" rx="0" fill="#f7ebdf" stroke="none" stroke-width="1"/>
+<text x="42" y="204" font-size="22" font-weight="700" fill="#573c30" text-anchor="start" >Trace faithfulness</text>
+<text x="43" y="232" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >Does the explanation reflect what</text>
+<text x="43" y="252" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >mattered?</text>
+<rect x="39" y="289" width="76" height="32" rx="5" fill="#ffffff" stroke="#718885" stroke-width="1.15"/>
+<text x="77.0" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Question</text>
+<rect x="139" y="267" width="91" height="32" rx="5" fill="#ffffff" stroke="#965121" stroke-width="1.15"/>
+<text x="184.5" y="288" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Original step</text>
+<rect x="139" y="309" width="91" height="32" rx="5" fill="#ffffff" stroke="#965121" stroke-width="1.15"/>
+<text x="184.5" y="330" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Edited step</text>
+<rect x="258" y="289" width="78" height="32" rx="5" fill="#965121" stroke="#965121" stroke-width="1.15"/>
+<text x="297.0" y="310" font-size="14" font-weight="600" fill="#fff" text-anchor="middle" >Compare</text>
+<path d="M115 305C124 305,129 283,138 283" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134 280l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M115 305C124 305,129 325,138 325" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134 322l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M230 283C239 283,248 305,257 305" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M253 302l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M230 325C239 325,248 305,257 305" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M253 302l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="43" cy="384" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="53" y="390" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Do Models Explain Themselves?</text>
+<text x="53" y="411" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Chen · 2024</text>
+<circle cx="43" cy="440" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="53" y="446" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Walk the Talk?</text>
+<text x="53" y="467" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Matton · 2025</text>
+<circle cx="43" cy="496" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="53" y="502" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Thought Branches</text>
+<text x="53" y="523" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Macar · 2026</text>
+<circle cx="43" cy="552" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="53" y="558" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Unlearning reasoning steps</text>
+<text x="53" y="579" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Tutek · 2025</text>
+<circle cx="43" cy="608" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="53" y="614" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Making Reasoning Matter</text>
+<text x="53" y="635" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Paul · 2024</text>
+<circle cx="43" cy="664" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="53" y="670" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Faithfulness metrics</text>
+<text x="53" y="691" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Gur-Arieh · 2026</text>
+<circle cx="43" cy="720" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="53" y="726" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Monitoring Monitorability</text>
+<text x="53" y="747" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Guan · 2026</text>
+<rect x="367" y="169" width="322" height="647" rx="10" fill="white" stroke="#d2dcd7" stroke-width="1"/>
+<rect x="368" y="170" width="320" height="189" rx="9" fill="#f7ebdf" stroke="none" stroke-width="1"/>
+<rect x="368" y="342" width="320" height="17" rx="0" fill="#f7ebdf" stroke="none" stroke-width="1"/>
+<text x="382" y="204" font-size="20" font-weight="700" fill="#573c30" text-anchor="start" >Uncertainty and abstention</text>
+<text x="383" y="232" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >Does the model know when to withhold</text>
+<text x="383" y="252" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >an answer?</text>
+<rect x="378" y="289" width="78" height="32" rx="5" fill="#ffffff" stroke="#718885" stroke-width="1.15"/>
+<text x="417.0" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Answers</text>
+<rect x="477" y="289" width="95" height="32" rx="5" fill="#ffffff" stroke="#965121" stroke-width="1.15"/>
+<text x="524.5" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Confidence</text>
+<rect x="601" y="267" width="76" height="32" rx="5" fill="#965121" stroke="#965121" stroke-width="1.15"/>
+<text x="639.0" y="288" font-size="14" font-weight="600" fill="#fff" text-anchor="middle" >Answer</text>
+<rect x="601" y="309" width="76" height="32" rx="5" fill="#965121" stroke="#965121" stroke-width="1.15"/>
+<text x="639.0" y="330" font-size="14" font-weight="600" fill="#fff" text-anchor="middle" >Abstain</text>
+<path d="M456 305H476" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M472 302l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M572 305C581 305,591 283,600 283" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M596 280l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M572 305C581 305,591 325,600 325" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M596 322l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="383" cy="384" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="393" y="390" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Detecting hallucinations</text>
+<text x="393" y="411" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Farquhar · 2024</text>
+<circle cx="383" cy="440" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="393" y="446" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Can LLMs Express Their</text>
+<text x="393" y="465" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Uncertainty?</text>
+<text x="393" y="486" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Xiong · 2024</text>
+<circle cx="383" cy="515" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="393" y="521" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Linguistic Calibration</text>
+<text x="393" y="542" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Band · 2024</text>
+<circle cx="383" cy="571" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="393" y="577" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Beyond Binary Rewards</text>
+<text x="393" y="598" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Damani · 2026</text>
+<circle cx="383" cy="627" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="393" y="633" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Conformal Language Modeling</text>
+<text x="393" y="654" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Quach · 2024</text>
+<circle cx="383" cy="683" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="393" y="689" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >AbstentionBench</text>
+<text x="393" y="710" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Kirichenko · 2025</text>
+<rect x="707" y="169" width="322" height="647" rx="10" fill="white" stroke="#d2dcd7" stroke-width="1"/>
+<rect x="708" y="170" width="320" height="189" rx="9" fill="#f7ebdf" stroke="none" stroke-width="1"/>
+<rect x="708" y="342" width="320" height="17" rx="0" fill="#f7ebdf" stroke="none" stroke-width="1"/>
+<text x="722" y="204" font-size="20" font-weight="700" fill="#573c30" text-anchor="start" >Judges and human decisions</text>
+<text x="723" y="232" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >Who makes the final judgment?</text>
+<rect x="719" y="289" width="76" height="32" rx="5" fill="#ffffff" stroke="#718885" stroke-width="1.15"/>
+<text x="757.0" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Response</text>
+<rect x="819" y="267" width="91" height="32" rx="5" fill="#ffffff" stroke="#965121" stroke-width="1.15"/>
+<text x="864.5" y="288" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Model judge</text>
+<rect x="819" y="309" width="91" height="32" rx="5" fill="#ffffff" stroke="#965121" stroke-width="1.15"/>
+<text x="864.5" y="330" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Person</text>
+<rect x="938" y="289" width="78" height="32" rx="5" fill="#965121" stroke="#965121" stroke-width="1.15"/>
+<text x="977.0" y="310" font-size="14" font-weight="600" fill="#fff" text-anchor="middle" >Decision</text>
+<path d="M795 305C804 305,809 283,818 283" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M814 280l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M795 305C804 305,809 325,818 325" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M814 322l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M910 283C919 283,928 305,937 305" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M933 302l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M910 325C919 325,928 305,937 305" fill="none" stroke="#965121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M933 302l4.5 3-4.5 3" fill="none" stroke="#965121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="723" cy="384" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="733" y="390" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >JudgeBench</text>
+<text x="733" y="411" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Tan · 2025</text>
+<circle cx="723" cy="440" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="733" y="446" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Judging the Judges</text>
+<text x="733" y="467" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Shi · 2025</text>
+<circle cx="723" cy="496" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="733" y="502" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Large Legal Fictions</text>
+<text x="733" y="523" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Dahl · 2024</text>
+<circle cx="723" cy="552" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="733" y="558" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >τ²-Bench</text>
+<text x="733" y="579" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Barres · 2026</text>
+<circle cx="723" cy="608" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="733" y="614" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Fostering Appropriate Reliance</text>
+<text x="733" y="635" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Kim · 2025</text>
+<circle cx="723" cy="664" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="733" y="670" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Diagnostic reasoning with AI</text>
+<text x="733" y="691" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Goh · 2024</text>
+<circle cx="723" cy="720" r="2.6" fill="#965121" stroke="none" stroke-width="1"/>
+<text x="733" y="726" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Patient care with GPT-4</text>
+<text x="733" y="747" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Goh · 2025</text>
+</svg>

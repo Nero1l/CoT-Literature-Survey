@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="838" viewBox="0 0 1056 838" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Model internals: a reading guide</title>
+<desc id="desc">What do you want to explain about the computation behind an answer? Latent reasoning: Latent multi-hop reasoning, Arithmetic Without Algorithms, Reasoning Theater, Iterative arithmetic during CoT, Internal Planning, Continuous latent reasoning. Learned representations: The Linear Representation Hypothesis, Beyond one-dimensional features, Sparse autoencoders, Revising feature explanations, SAEBench, Are Sparse Autoencoders Useful?. Circuits and interventions: Activation patching, Edge pruning, Sparse feature circuits, Steering Llama 2, Reliability of steering vectors, AlphaEdit, Detecting Strategic Deception.</desc>
+<rect x="0" y="0" width="1056" height="838" rx="15" fill="#fafaf6" stroke="none" stroke-width="1"/>
+<rect x="18" y="16" width="1020" height="106" rx="13" fill="#323b5f" stroke="none" stroke-width="1"/>
+<text x="41" y="62" font-size="36" font-weight="700" fill="#fff" text-anchor="start" >Model internals</text>
+<text x="42" y="94" font-size="20" font-weight="400" fill="#f4f5f1" text-anchor="start" >What do you want to explain about the computation behind an answer?</text>
+<text x="1010" y="60" font-size="21" font-weight="600" fill="#fff" text-anchor="end" >19 papers</text>
+<path d="M188 145V165" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M184 159l4 7 4-7" fill="none" stroke="#79908c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M528 145V165" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524 159l4 7 4-7" fill="none" stroke="#79908c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M868 145V165" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M864 159l4 7 4-7" fill="none" stroke="#79908c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M188 145h680M528 122v23" fill="none" stroke="#79908c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="27" y="169" width="322" height="647" rx="10" fill="white" stroke="#d2dcd7" stroke-width="1"/>
+<rect x="28" y="170" width="320" height="189" rx="9" fill="#ebeaf6" stroke="none" stroke-width="1"/>
+<rect x="28" y="342" width="320" height="17" rx="0" fill="#ebeaf6" stroke="none" stroke-width="1"/>
+<text x="42" y="204" font-size="22" font-weight="700" fill="#323b5f" text-anchor="start" >Latent reasoning</text>
+<text x="43" y="232" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >When does an answer begin to take</text>
+<text x="43" y="252" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >shape?</text>
+<rect x="40" y="289" width="83" height="32" rx="5" fill="#ffffff" stroke="#718885" stroke-width="1.15"/>
+<text x="81.5" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Prompt</text>
+<rect x="146" y="289" width="82" height="32" rx="5" fill="#ffffff" stroke="#525c9e" stroke-width="1.15"/>
+<text x="187.0" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >States</text>
+<rect x="251" y="289" width="84" height="32" rx="5" fill="#525c9e" stroke="#525c9e" stroke-width="1.15"/>
+<text x="293.0" y="310" font-size="14" font-weight="600" fill="#fff" text-anchor="middle" >Answer</text>
+<path d="M123 305H145" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M141 302l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M228 305H250" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M246 302l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="161" y="277" width="15" height="7" rx="1" fill="#c2bfd5" stroke="none" stroke-width="1"/>
+<rect x="173" y="277" width="15" height="7" rx="1" fill="#a7a4cc" stroke="none" stroke-width="1"/>
+<rect x="185" y="277" width="15" height="7" rx="1" fill="#7475a0" stroke="none" stroke-width="1"/>
+<circle cx="43" cy="384" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="53" y="390" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Latent multi-hop reasoning</text>
+<text x="53" y="411" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Yang · 2025</text>
+<circle cx="43" cy="440" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="53" y="446" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Arithmetic Without Algorithms</text>
+<text x="53" y="467" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Nikankin · 2025</text>
+<circle cx="43" cy="496" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="53" y="502" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Reasoning Theater</text>
+<text x="53" y="523" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Boppana · 2026</text>
+<circle cx="43" cy="552" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="53" y="558" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Iterative arithmetic during CoT</text>
+<text x="53" y="579" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Kudo · 2026</text>
+<circle cx="43" cy="608" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="53" y="614" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Internal Planning</text>
+<text x="53" y="635" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Ustaomeroglu · 2026</text>
+<circle cx="43" cy="664" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="53" y="670" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Continuous latent reasoning</text>
+<text x="53" y="691" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Hao · 2025</text>
+<rect x="367" y="169" width="322" height="647" rx="10" fill="white" stroke="#d2dcd7" stroke-width="1"/>
+<rect x="368" y="170" width="320" height="189" rx="9" fill="#ebeaf6" stroke="none" stroke-width="1"/>
+<rect x="368" y="342" width="320" height="17" rx="0" fill="#ebeaf6" stroke="none" stroke-width="1"/>
+<text x="382" y="204" font-size="22" font-weight="700" fill="#323b5f" text-anchor="start" >Learned representations</text>
+<text x="383" y="232" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >What information is encoded inside the</text>
+<text x="383" y="252" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >model?</text>
+<rect x="380" y="289" width="83" height="32" rx="5" fill="#ffffff" stroke="#718885" stroke-width="1.15"/>
+<text x="421.5" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Activations</text>
+<rect x="486" y="289" width="82" height="32" rx="5" fill="#ffffff" stroke="#525c9e" stroke-width="1.15"/>
+<text x="527.0" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Features</text>
+<rect x="591" y="289" width="84" height="32" rx="5" fill="#525c9e" stroke="#525c9e" stroke-width="1.15"/>
+<text x="633.0" y="310" font-size="14" font-weight="600" fill="#fff" text-anchor="middle" >Concepts</text>
+<path d="M463 305H485" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M481 302l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M568 305H590" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M586 302l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="383" cy="384" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="393" y="390" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >The Linear Representation</text>
+<text x="393" y="409" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Hypothesis</text>
+<text x="393" y="430" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Park · 2024</text>
+<circle cx="383" cy="459" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="393" y="465" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Beyond one-dimensional</text>
+<text x="393" y="484" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >features</text>
+<text x="393" y="505" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Engels · 2025</text>
+<circle cx="383" cy="534" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="393" y="540" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Sparse autoencoders</text>
+<text x="393" y="561" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Huben · 2024</text>
+<circle cx="383" cy="590" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="393" y="596" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Revising feature explanations</text>
+<text x="393" y="617" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Ma · 2025</text>
+<circle cx="383" cy="646" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="393" y="652" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >SAEBench</text>
+<text x="393" y="673" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Karvonen · 2025</text>
+<circle cx="383" cy="702" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="393" y="708" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Are Sparse Autoencoders</text>
+<text x="393" y="727" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Useful?</text>
+<text x="393" y="748" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Kantamneni · 2025</text>
+<rect x="707" y="169" width="322" height="647" rx="10" fill="white" stroke="#d2dcd7" stroke-width="1"/>
+<rect x="708" y="170" width="320" height="189" rx="9" fill="#ebeaf6" stroke="none" stroke-width="1"/>
+<rect x="708" y="342" width="320" height="17" rx="0" fill="#ebeaf6" stroke="none" stroke-width="1"/>
+<text x="722" y="204" font-size="20" font-weight="700" fill="#323b5f" text-anchor="start" >Circuits and interventions</text>
+<text x="723" y="232" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >Which components influence the</text>
+<text x="723" y="252" font-size="17" font-weight="400" fill="#415964" text-anchor="start" >output?</text>
+<rect x="719" y="289" width="76" height="32" rx="5" fill="#ffffff" stroke="#718885" stroke-width="1.15"/>
+<text x="757.0" y="310" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Model</text>
+<rect x="819" y="267" width="91" height="32" rx="5" fill="#ffffff" stroke="#525c9e" stroke-width="1.15"/>
+<text x="864.5" y="288" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Baseline</text>
+<rect x="819" y="309" width="91" height="32" rx="5" fill="#ffffff" stroke="#525c9e" stroke-width="1.15"/>
+<text x="864.5" y="330" font-size="14" font-weight="600" fill="#142f39" text-anchor="middle" >Intervention</text>
+<rect x="938" y="289" width="78" height="32" rx="5" fill="#525c9e" stroke="#525c9e" stroke-width="1.15"/>
+<text x="977.0" y="310" font-size="14" font-weight="600" fill="#fff" text-anchor="middle" >Compare</text>
+<path d="M795 305C804 305,809 283,818 283" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M814 280l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M795 305C804 305,809 325,818 325" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M814 322l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M910 283C919 283,928 305,937 305" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M933 302l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M910 325C919 325,928 305,937 305" fill="none" stroke="#525c9e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M933 302l4.5 3-4.5 3" fill="none" stroke="#525c9e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="723" cy="384" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="733" y="390" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Activation patching</text>
+<text x="733" y="411" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Zhang &amp; Nanda · 2024</text>
+<circle cx="723" cy="440" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="733" y="446" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Edge pruning</text>
+<text x="733" y="467" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Bhaskar · 2024</text>
+<circle cx="723" cy="496" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="733" y="502" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Sparse feature circuits</text>
+<text x="733" y="523" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Kharlapenko · 2025</text>
+<circle cx="723" cy="552" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="733" y="558" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Steering Llama 2</text>
+<text x="733" y="579" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Rimsky · 2024</text>
+<circle cx="723" cy="608" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="733" y="614" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Reliability of steering vectors</text>
+<text x="733" y="635" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Tan · 2024</text>
+<circle cx="723" cy="664" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="733" y="670" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >AlphaEdit</text>
+<text x="733" y="691" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Fang · 2025</text>
+<circle cx="723" cy="720" r="2.6" fill="#525c9e" stroke="none" stroke-width="1"/>
+<text x="733" y="726" font-size="18" font-weight="650" fill="#142f39" text-anchor="start" >Detecting Strategic Deception</text>
+<text x="733" y="747" font-size="15.5" font-weight="400" fill="#415964" text-anchor="start" >Goldowsky-Dill · 2025</text>
+</svg>
