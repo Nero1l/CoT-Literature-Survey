@@ -1,6 +1,6 @@
 # Paper index
 
-All **58 papers** in the collection, grouped by direction and topic. Each title jumps to its illustrated entry on the survey homepage. [Survey home](../README.md)
+All **58 papers** in the collection, grouped by direction and topic. Each title jumps to its summary on the survey homepage. [Survey home](../README.md)
 
 ## [Reasoning strategies](../README.md#reasoning-strategies)
 

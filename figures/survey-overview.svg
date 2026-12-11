@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="716" viewBox="0 0 1000 716" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Chain-of-thought research: three directions, nine topics, and representative papers</title>
+  <desc id="desc">Read each row from the research direction on the left to a topic and two papers on the right. Reasoning strategies (19 papers). Prompting and decomposition: To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning and SELF-DISCOVER: Large Language Models Self-Compose Reasoning Structures. Adaptive inference: s1: Simple test-time scaling and Thinkless: LLM Learns When to Think. Verification and selection: Let's Verify Step by Step and ProcessBench: Identifying Process Errors in Mathematical Reasoning. Decision reliability (20 papers). Trace faithfulness: Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations and Thought Branches: Interpreting LLM Reasoning Requires Resampling. Uncertainty and abstention: Detecting hallucinations in large language models using semantic entropy and AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions. Judges and human decisions: JudgeBench: A Benchmark for Evaluating LLM-Based Judges and Fostering Appropriate Reliance on Large Language Models: The Role of Explanations, Sources, and Inconsistencies. Model internals (19 papers). Latent reasoning: Arithmetic Without Algorithms: Language Models Solve Math with a Bag of Heuristics and Reasoning Theater: Disentangling Model Beliefs from Chain-of-Thought. Learned representations: The Linear Representation Hypothesis and the Geometry of Large Language Models and SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability. Circuits and interventions: Finding Transformer Circuits With Edge Pruning and AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models.</desc>
+  <rect x="1" y="1" width="998" height="714" fill="#fbfaf6" rx="15" stroke="#deddd4" />
+  <text x="28" y="51" font-size="36" fill="#192e37" font-weight="400" text-anchor="start" font-family="Georgia, Times New Roman, serif">Chain-of-thought research</text>
+  <text x="971" y="48" font-size="17" fill="#40545e" font-weight="400" text-anchor="end">3 directions  /  9 topics  /  58 papers</text>
+  <path d="M28 70H972" fill="none" stroke="#c4c8c4" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="28" y="96" font-size="13" fill="#4c5c63" font-weight="700" text-anchor="start" letter-spacing="1.1">RESEARCH DIRECTION</text>
+  <text x="252" y="96" font-size="13" fill="#4c5c63" font-weight="700" text-anchor="start" letter-spacing="1.1">TOPIC</text>
+  <text x="578" y="96" font-size="13" fill="#4c5c63" font-weight="700" text-anchor="start" letter-spacing="1.1">REPRESENTATIVE PAPERS</text>
+  <g id="reasoning-strategies">
+    <rect x="24" y="110" width="952" height="186" fill="#ffffff" rx="10" stroke="#d7dcda" />
+    <rect x="24" y="110" width="183" height="186" fill="#173e3b" rx="10" />
+    <g transform="translate(49 137)">
+      <path d="M0 10H10Q14 10 18 5L24 0H37M10 10Q14 10 18 15L24 20H37" fill="none" stroke="#afcec4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="0" cy="10" r="3" fill="#ffffff" />
+      <circle cx="37" cy="0" r="3" fill="#ffffff" />
+      <circle cx="37" cy="20" r="3" fill="#ffffff" />
+    </g>
+    <text x="45" y="197" font-size="25" fill="#ffffff" font-weight="700" text-anchor="start">Reasoning</text>
+    <text x="45" y="225" font-size="25" fill="#ffffff" font-weight="700" text-anchor="start">strategies</text>
+    <text x="46" y="265" font-size="17" fill="#f5f5ee" font-weight="400" text-anchor="start">19 papers</text>
+    <path d="M207 203H222 M222 141V265" fill="none" stroke="#37766c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-prompting">
+      <path d="M222 141H240" fill="none" stroke="#37766c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="141" r="3.3" fill="#37766c" />
+      <rect x="246" y="121" width="286" height="40" fill="#eaf3f0" rx="7" />
+      <text x="256" y="147" font-size="18" fill="#173e3b" font-weight="700" text-anchor="start">Prompting and decomposition</text>
+      <path d="M532 141H546 M546 129V153 M546 129H562 M546 153H562" fill="none" stroke="#37766c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-prompting-01">
+        <title>To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning — Zayne Sprague et al. · ICLR 2025</title>
+        <circle cx="563" cy="129" r="2.4" fill="#37766c" />
+        <text x="577" y="134" font-size="16" fill="#243843" font-weight="400" text-anchor="start">To CoT or not to CoT?</text>
+        <text x="960" y="134" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Sprague · 2025</text>
+      </g>
+      <g id="paper-prompting-05">
+        <title>SELF-DISCOVER: Large Language Models Self-Compose Reasoning Structures — Pei Zhou et al. · NeurIPS 2024</title>
+        <circle cx="563" cy="153" r="2.4" fill="#37766c" />
+        <text x="577" y="158" font-size="16" fill="#243843" font-weight="400" text-anchor="start">SELF-DISCOVER</text>
+        <text x="960" y="158" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Zhou · 2024</text>
+      </g>
+    </g>
+    <path d="M247 172H960" fill="none" stroke="#e5e8e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-adaptive-compute">
+      <path d="M222 203H240" fill="none" stroke="#37766c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="203" r="3.3" fill="#37766c" />
+      <rect x="246" y="183" width="286" height="40" fill="#eaf3f0" rx="7" />
+      <text x="256" y="209" font-size="18" fill="#173e3b" font-weight="700" text-anchor="start">Adaptive inference</text>
+      <path d="M532 203H546 M546 191V215 M546 191H562 M546 215H562" fill="none" stroke="#37766c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-adaptive-compute-03">
+        <title>s1: Simple test-time scaling — Niklas Muennighoff et al. · EMNLP 2025</title>
+        <circle cx="563" cy="191" r="2.4" fill="#37766c" />
+        <text x="577" y="196" font-size="16" fill="#243843" font-weight="400" text-anchor="start">s1: Simple test-time scaling</text>
+        <text x="960" y="196" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Muennighoff · 2025</text>
+      </g>
+      <g id="paper-adaptive-compute-04">
+        <title>Thinkless: LLM Learns When to Think — Gongfan Fang et al. · NeurIPS 2025</title>
+        <circle cx="563" cy="215" r="2.4" fill="#37766c" />
+        <text x="577" y="220" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Thinkless</text>
+        <text x="960" y="220" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Fang · 2025</text>
+      </g>
+    </g>
+    <path d="M247 234H960" fill="none" stroke="#e5e8e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-verification">
+      <path d="M222 265H240" fill="none" stroke="#37766c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="265" r="3.3" fill="#37766c" />
+      <rect x="246" y="245" width="286" height="40" fill="#eaf3f0" rx="7" />
+      <text x="256" y="271" font-size="18" fill="#173e3b" font-weight="700" text-anchor="start">Verification and selection</text>
+      <path d="M532 265H546 M546 253V277 M546 253H562 M546 277H562" fill="none" stroke="#37766c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-verification-01">
+        <title>Let's Verify Step by Step — Lightman et al. · ICLR 2024</title>
+        <circle cx="563" cy="253" r="2.4" fill="#37766c" />
+        <text x="577" y="258" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Let’s Verify Step by Step</text>
+        <text x="960" y="258" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Lightman · 2024</text>
+      </g>
+      <g id="paper-verification-03">
+        <title>ProcessBench: Identifying Process Errors in Mathematical Reasoning — Zheng et al. · ACL 2025</title>
+        <circle cx="563" cy="277" r="2.4" fill="#37766c" />
+        <text x="577" y="282" font-size="16" fill="#243843" font-weight="400" text-anchor="start">ProcessBench</text>
+        <text x="960" y="282" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Zheng · 2025</text>
+      </g>
+    </g>
+  </g>
+  <g id="decision-reliability">
+    <rect x="24" y="309" width="952" height="186" fill="#ffffff" rx="10" stroke="#d7dcda" />
+    <rect x="24" y="309" width="183" height="186" fill="#573c30" rx="10" />
+    <g transform="translate(49 336)">
+      <path d="M2 1H18L28 5V13Q26 23 15 28Q4 23 2 13Z" fill="none" stroke="#dcc3ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M8 13L13 18L22 8" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="45" y="396" font-size="25" fill="#ffffff" font-weight="700" text-anchor="start">Decision</text>
+    <text x="45" y="424" font-size="25" fill="#ffffff" font-weight="700" text-anchor="start">reliability</text>
+    <text x="46" y="464" font-size="17" fill="#f5f5ee" font-weight="400" text-anchor="start">20 papers</text>
+    <path d="M207 402H222 M222 340V464" fill="none" stroke="#996442" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-faithfulness">
+      <path d="M222 340H240" fill="none" stroke="#996442" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="340" r="3.3" fill="#996442" />
+      <rect x="246" y="320" width="286" height="40" fill="#f7eee6" rx="7" />
+      <text x="256" y="346" font-size="18" fill="#573c30" font-weight="700" text-anchor="start">Trace faithfulness</text>
+      <path d="M532 340H546 M546 328V352 M546 328H562 M546 352H562" fill="none" stroke="#996442" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-faithfulness-02">
+        <title>Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations — Katie Matton et al. · ICLR 2025</title>
+        <circle cx="563" cy="328" r="2.4" fill="#996442" />
+        <text x="577" y="333" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Walk the Talk?</text>
+        <text x="960" y="333" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Matton · 2025</text>
+      </g>
+      <g id="paper-faithfulness-03">
+        <title>Thought Branches: Interpreting LLM Reasoning Requires Resampling — Uzay Macar et al. · ICLR 2026</title>
+        <circle cx="563" cy="352" r="2.4" fill="#996442" />
+        <text x="577" y="357" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Thought Branches</text>
+        <text x="960" y="357" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Macar · 2026</text>
+      </g>
+    </g>
+    <path d="M247 371H960" fill="none" stroke="#e5e8e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-uncertainty">
+      <path d="M222 402H240" fill="none" stroke="#996442" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="402" r="3.3" fill="#996442" />
+      <rect x="246" y="382" width="286" height="40" fill="#f7eee6" rx="7" />
+      <text x="256" y="408" font-size="18" fill="#573c30" font-weight="700" text-anchor="start">Uncertainty and abstention</text>
+      <path d="M532 402H546 M546 390V414 M546 390H562 M546 414H562" fill="none" stroke="#996442" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-uncertainty-01">
+        <title>Detecting hallucinations in large language models using semantic entropy — Farquhar et al. · Nature 2024</title>
+        <circle cx="563" cy="390" r="2.4" fill="#996442" />
+        <text x="577" y="395" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Detecting hallucinations</text>
+        <text x="960" y="395" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Farquhar · 2024</text>
+      </g>
+      <g id="paper-uncertainty-06">
+        <title>AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions — Kirichenko et al. · NeurIPS 2025, Datasets and Benchmarks</title>
+        <circle cx="563" cy="414" r="2.4" fill="#996442" />
+        <text x="577" y="419" font-size="16" fill="#243843" font-weight="400" text-anchor="start">AbstentionBench</text>
+        <text x="960" y="419" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Kirichenko · 2025</text>
+      </g>
+    </g>
+    <path d="M247 433H960" fill="none" stroke="#e5e8e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-judges-and-decisions">
+      <path d="M222 464H240" fill="none" stroke="#996442" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="464" r="3.3" fill="#996442" />
+      <rect x="246" y="444" width="286" height="40" fill="#f7eee6" rx="7" />
+      <text x="256" y="470" font-size="18" fill="#573c30" font-weight="700" text-anchor="start">Judges and human decisions</text>
+      <path d="M532 464H546 M546 452V476 M546 452H562 M546 476H562" fill="none" stroke="#996442" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-judges-and-decisions-01">
+        <title>JudgeBench: A Benchmark for Evaluating LLM-Based Judges — Tan et al. · ICLR 2025</title>
+        <circle cx="563" cy="452" r="2.4" fill="#996442" />
+        <text x="577" y="457" font-size="16" fill="#243843" font-weight="400" text-anchor="start">JudgeBench</text>
+        <text x="960" y="457" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Tan · 2025</text>
+      </g>
+      <g id="paper-judges-and-decisions-05">
+        <title>Fostering Appropriate Reliance on Large Language Models: The Role of Explanations, Sources, and Inconsistencies — Kim et al. · CHI 2025</title>
+        <circle cx="563" cy="476" r="2.4" fill="#996442" />
+        <text x="577" y="481" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Fostering Appropriate Reliance</text>
+        <text x="960" y="481" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Kim · 2025</text>
+      </g>
+    </g>
+  </g>
+  <g id="model-internals">
+    <rect x="24" y="508" width="952" height="186" fill="#ffffff" rx="10" stroke="#d7dcda" />
+    <rect x="24" y="508" width="183" height="186" fill="#323b5f" rx="10" />
+    <g transform="translate(49 535)">
+      <path d="M0 15L11 2L22 15L34 3M0 15L13 27L22 15L34 26" fill="none" stroke="#c4c7df" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="0" cy="15" r="2.8" fill="#ffffff" />
+      <circle cx="11" cy="2" r="2.8" fill="#ffffff" />
+      <circle cx="22" cy="15" r="2.8" fill="#ffffff" />
+      <circle cx="34" cy="3" r="2.8" fill="#ffffff" />
+      <circle cx="13" cy="27" r="2.8" fill="#ffffff" />
+      <circle cx="34" cy="26" r="2.8" fill="#ffffff" />
+    </g>
+    <text x="45" y="595" font-size="25" fill="#ffffff" font-weight="700" text-anchor="start">Model</text>
+    <text x="45" y="623" font-size="25" fill="#ffffff" font-weight="700" text-anchor="start">internals</text>
+    <text x="46" y="663" font-size="17" fill="#f5f5ee" font-weight="400" text-anchor="start">19 papers</text>
+    <path d="M207 601H222 M222 539V663" fill="none" stroke="#636d9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-internal-reasoning">
+      <path d="M222 539H240" fill="none" stroke="#636d9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="539" r="3.3" fill="#636d9c" />
+      <rect x="246" y="519" width="286" height="40" fill="#eeeef6" rx="7" />
+      <text x="256" y="545" font-size="18" fill="#323b5f" font-weight="700" text-anchor="start">Latent reasoning</text>
+      <path d="M532 539H546 M546 527V551 M546 527H562 M546 551H562" fill="none" stroke="#636d9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-internal-reasoning-02">
+        <title>Arithmetic Without Algorithms: Language Models Solve Math with a Bag of Heuristics — Nikankin et al. · ICLR 2025</title>
+        <circle cx="563" cy="527" r="2.4" fill="#636d9c" />
+        <text x="577" y="532" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Arithmetic Without Algorithms</text>
+        <text x="960" y="532" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Nikankin · 2025</text>
+      </g>
+      <g id="paper-internal-reasoning-03">
+        <title>Reasoning Theater: Disentangling Model Beliefs from Chain-of-Thought — Boppana et al. · ICML 2026</title>
+        <circle cx="563" cy="551" r="2.4" fill="#636d9c" />
+        <text x="577" y="556" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Reasoning Theater</text>
+        <text x="960" y="556" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Boppana · 2026</text>
+      </g>
+    </g>
+    <path d="M247 570H960" fill="none" stroke="#e5e8e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-representations">
+      <path d="M222 601H240" fill="none" stroke="#636d9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="601" r="3.3" fill="#636d9c" />
+      <rect x="246" y="581" width="286" height="40" fill="#eeeef6" rx="7" />
+      <text x="256" y="607" font-size="18" fill="#323b5f" font-weight="700" text-anchor="start">Learned representations</text>
+      <path d="M532 601H546 M546 589V613 M546 589H562 M546 613H562" fill="none" stroke="#636d9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-representations-01">
+        <title>The Linear Representation Hypothesis and the Geometry of Large Language Models — Park et al. · ICML 2024</title>
+        <circle cx="563" cy="589" r="2.4" fill="#636d9c" />
+        <text x="577" y="594" font-size="16" fill="#243843" font-weight="400" text-anchor="start">The Linear Representation Hypothesis</text>
+        <text x="960" y="594" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Park · 2024</text>
+      </g>
+      <g id="paper-representations-05">
+        <title>SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability — Karvonen et al. · ICML 2025</title>
+        <circle cx="563" cy="613" r="2.4" fill="#636d9c" />
+        <text x="577" y="618" font-size="16" fill="#243843" font-weight="400" text-anchor="start">SAEBench</text>
+        <text x="960" y="618" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Karvonen · 2025</text>
+      </g>
+    </g>
+    <path d="M247 632H960" fill="none" stroke="#e5e8e6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="topic-circuits">
+      <path d="M222 663H240" fill="none" stroke="#636d9c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="240" cy="663" r="3.3" fill="#636d9c" />
+      <rect x="246" y="643" width="286" height="40" fill="#eeeef6" rx="7" />
+      <text x="256" y="669" font-size="18" fill="#323b5f" font-weight="700" text-anchor="start">Circuits and interventions</text>
+      <path d="M532 663H546 M546 651V675 M546 651H562 M546 675H562" fill="none" stroke="#636d9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="paper-circuits-02">
+        <title>Finding Transformer Circuits With Edge Pruning — Bhaskar et al. · NeurIPS 2024</title>
+        <circle cx="563" cy="651" r="2.4" fill="#636d9c" />
+        <text x="577" y="656" font-size="16" fill="#243843" font-weight="400" text-anchor="start">Finding Transformer Circuits</text>
+        <text x="960" y="656" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Bhaskar · 2024</text>
+      </g>
+      <g id="paper-circuits-06">
+        <title>AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models — Fang et al. · ICLR 2025</title>
+        <circle cx="563" cy="675" r="2.4" fill="#636d9c" />
+        <text x="577" y="680" font-size="16" fill="#243843" font-weight="400" text-anchor="start">AlphaEdit</text>
+        <text x="960" y="680" font-size="15" fill="#485b65" font-weight="400" text-anchor="end">Fang · 2025</text>
+      </g>
+    </g>
+  </g>
+</svg>
